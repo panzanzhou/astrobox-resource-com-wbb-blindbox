@@ -3,15 +3,19 @@
     "id": "com.wbb.blindbox",
     "restype": "quick_app",
     "name": "腕上盲盒",
-    "description": "v1.9.1更新|融合终于能用了 —— 修复了选好两件物品却点不动的bug，同稀有度2合1，成功率一目了然\n•开箱有震感 —— 每次点击宝箱都会轻轻震动一下，手感拉满\n•三款隐藏款登场 —— 豆包（橙）、DeepSeek（蓝）、ChatGPT（绿）加入隐藏图鉴，等你来收集•奶龙变稀有了 —— 爆率大幅下调，曾经人手一只的它，现在是可遇不可求\n•全新应用图标 —— 紫发少女捧盒，一眼认出你的盲盒\nv1.9.0更新|奶龙加冕，无价之宝**>隐藏款「奶龙」正式升格为非卖品——世间仅此一条，再多金币也换不走。开到即赚到，且开且珍惜！\n开到者可已进群找我要高额金币兑换码\n1.6.1重大更新！！！\n1、修复无法滑动bug\n2、新增无品文章介绍（有点睿智）\n3、新增兑换码（实测有效）\n4加q1126316461赠送兑换码v1.9.1更新|融合终于能用了 —— 修复了选好两件物品却点不动的bug，同稀有度2合1，成功率一目了然\n•开箱有震感 —— 每次点击宝箱都会轻轻震动一下，手感拉满\n•三款隐藏款登场 —— 豆包（橙）、DeepSeek（蓝）、ChatGPT（绿）加入隐藏图鉴，等你来收集•奶龙变稀有了 —— 爆率大幅下调，曾经人手一只的它，现在是可遇不可求\n•全新应用图标 —— 紫发少女捧盒，一眼认出你的盲盒\nv1.9.0更新|奶龙加冕，无价之宝**>隐藏款「奶龙」正式升格为非卖品——世间仅此一条，再多金币也换不走。开到即赚到，且开且珍惜！\n开到者可已进群找我要高额金币兑换码\n1.6.1重大更新！！！\n1、修复无法滑动bug\n2、新增无品文章介绍（有点睿智）\n3、新增兑换码（实测有效）\n4加q1126316461赠送兑换码",
+    "description": "v2.1.1更新|· 更圆净 · 更贴合 · 更顺手 本次聚焦图标与体验打磨，玩法与爆率规则不变。\n1.全新圆形图标，告别白边 —— 正圆去白边，桌面显示更干净\n2.大小屏全面自适应 —— 一套包适配 9 / 9 Pro / 10 / 10 Pro\n3.修复「无法退出」，返回更顺畅 —— 弹窗先关再返回，设置页新增「退出应用」\n4.三大新模式已就位 —— 幸运转盘 / 欧气十连 / 图鉴集奖\nv1.9.1更新|融合终于能用了 —— 修复了选好两件物品却点不动的bug，同稀有度2合1，成功率一目了然\n•开箱有震感 —— 每次点击宝箱都会轻轻震动一下，手感拉满\n•三款隐藏款登场 —— 豆包（橙）、DeepSeek（蓝）、ChatGPT（绿）加入隐藏图鉴，等你来收集•奶龙变稀有了 —— 爆率大幅下调，曾经人手一只的它，现在是可遇不可求\n•全新应用图标 —— 紫发少女捧盒，一眼认出你的盲盒\nv1.9.0更新|奶龙加冕，无价之宝**>隐藏款「奶龙」正式升格为非卖品——世间仅此一条，再多金币也换不走。开到即赚到，且开且珍惜！\n开到者可已进群找我要高额金币兑换码\n1.6.1重大更新！！！\n1、修复无法滑动bug\n2、新增无品文章介绍（有点睿智）\n3、新增兑换码（实测有效）\n4加q1126316461赠送兑换码",
     "preview": [
-      "media/Screenshot_2026_1213_110327.png",
       "media/Screenshot_2026_1213_110355.png",
+      "media/Screenshot_2026_1213_110327.png",
       "media/Screenshot_2026_1213_110718.png",
-      "media/Shell++_17.png"
+      "media/Shell++_17.png",
+      "media/Shell++_4.png",
+      "media/Shell++_2.png",
+      "media/Shell++_1.png",
+      "media/IMG_20261227_105205.png"
     ],
     "icon": "media/IMG_20261213_111550.webp",
-    "cover": "media/IMG_20261213_112220.webp",
+    "cover": "media/IMG_20261227_105225.png",
     "author": [
       {
         "name": "z_name",
@@ -22,24 +26,24 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.9.2",
-      "file_name": "downloads/【9Pro-10Pro】com.wbb.blindbox.release.1.9.2.rpk",
-      "versionCode": 17
+      "version": "2.1.1",
+      "file_name": "downloads/腕上盲盒_v2.1.1_自适应通用版_9-10-9Pro-10Pro.rpk",
+      "versionCode": 22
     },
     "xmb10p": {
-      "version": "1.9.2",
-      "file_name": "downloads/【9Pro-10Pro】com.wbb.blindbox.release.1.9.2.rpk",
-      "versionCode": 17
+      "version": "2.1.1",
+      "file_name": "downloads/腕上盲盒_v2.1.1_自适应通用版_9-10-9Pro-10Pro.rpk",
+      "versionCode": 22
     },
     "xmb9": {
-      "version": "1.9.2",
-      "file_name": "downloads/【9-10】com.wbb.blindbox.release.1.9.2.rpk",
-      "versionCode": 17
+      "version": "2.1.1",
+      "file_name": "downloads/腕上盲盒_v2.1.1_自适应通用版_9-10-9Pro-10Pro.rpk",
+      "versionCode": 22
     },
     "xmb10": {
-      "version": "1.9.2",
-      "file_name": "downloads/【9-10】com.wbb.blindbox.release.1.9.2.rpk",
-      "versionCode": 17
+      "version": "2.1.1",
+      "file_name": "downloads/腕上盲盒_v2.1.1_自适应通用版_9-10-9Pro-10Pro.rpk",
+      "versionCode": 22
     }
   },
   "ext": {}
